@@ -40,3 +40,4 @@
 - [Yes Sir I Can Boogie Shirt Retro 70s Disco Music Graphic Tee printzoraq](products/yes-sir-i-can-boogie-shirt-retro-70s-disco-music-graphic-tee-printzoraq.md)
 - [When God Made Elkins Funny Hometown Pride Shirt](products/when-god-made-elkins-funny-hometown-pride-shirt.md)
 - [Wu-Tang Is for Da Bears Shirt Chicago Football Tee](products/wu-tang-is-for-da-bears-shirt-chicago-football-tee.md)
+- [Wisconsin Badgers The Axe Is Back 2026 Victory Shirt](products/wisconsin-badgers-the-axe-is-back-2026-victory-shirt.md)
