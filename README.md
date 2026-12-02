@@ -42,3 +42,4 @@
 - [Wu-Tang Is for Da Bears Shirt Chicago Football Tee](products/wu-tang-is-for-da-bears-shirt-chicago-football-tee.md)
 - [Wisconsin Badgers The Axe Is Back 2026 Victory Shirt](products/wisconsin-badgers-the-axe-is-back-2026-victory-shirt.md)
 - [What Part Don’t You Understand Engine Diagram Shirt](products/what-part-don-t-you-understand-engine-diagram-shirt.md)
+- [What You Can't Control Mindfulness Collage T-Shirt](products/what-you-can-t-control-mindfulness-collage-t-shirt.md)
