@@ -45,3 +45,4 @@
 - [What You Can't Control Mindfulness Collage T-Shirt](products/what-you-can-t-control-mindfulness-collage-t-shirt.md)
 - [Auburn Tigers Iron Bowl 30-23 Victory Shirt 2026](products/auburn-tigers-iron-bowl-30-23-victory-shirt-2026.md)
 - [Sarcastic Asshole Quote Shirt: Find Out Next Week Tee](products/sarcastic-asshole-quote-shirt-find-out-next-week-tee.md)
+- [Toronto Blue Jays Distressed Logo Baseball Shirt](products/toronto-blue-jays-distressed-logo-baseball-shirt.md)
