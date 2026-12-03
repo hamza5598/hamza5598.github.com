@@ -47,3 +47,4 @@
 - [Sarcastic Asshole Quote Shirt: Find Out Next Week Tee](products/sarcastic-asshole-quote-shirt-find-out-next-week-tee.md)
 - [Toronto Blue Jays Distressed Logo Baseball Shirt](products/toronto-blue-jays-distressed-logo-baseball-shirt.md)
 - [Milwaukee Brewers Distressed Logo Baseball Shirt](products/milwaukee-brewers-distressed-logo-baseball-shirt.md)
+- [We Only Get One Life, Be Happy Quote Shirt](products/we-only-get-one-life-be-happy-quote-shirt.md)
