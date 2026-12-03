@@ -43,3 +43,4 @@
 - [Wisconsin Badgers The Axe Is Back 2026 Victory Shirt](products/wisconsin-badgers-the-axe-is-back-2026-victory-shirt.md)
 - [What Part Don’t You Understand Engine Diagram Shirt](products/what-part-don-t-you-understand-engine-diagram-shirt.md)
 - [What You Can't Control Mindfulness Collage T-Shirt](products/what-you-can-t-control-mindfulness-collage-t-shirt.md)
+- [Auburn Tigers Iron Bowl 30-23 Victory Shirt 2026](products/auburn-tigers-iron-bowl-30-23-victory-shirt-2026.md)
