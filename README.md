@@ -52,3 +52,4 @@
 - [Unphotogenic Club Cryptid Shirt with Bigfoot, Yeti and Nessie](products/unphotogenic-club-cryptid-shirt-with-bigfoot-yeti-and-nessie.md)
 - [You Shall Not Pet Wizard Cat Fantasy Parody T-Shirt](products/you-shall-not-pet-wizard-cat-fantasy-parody-t-shirt.md)
 - [Ty Clark III No. 4 Wake Forest Demon Deacons Football Tee](products/ty-clark-iii-no-4-wake-forest-demon-deacons-football-tee.md)
+- [Georgia Southern 2026 Sun Belt Champions 41-17 Shirt](products/georgia-southern-2026-sun-belt-champions-41-17-shirt.md)
