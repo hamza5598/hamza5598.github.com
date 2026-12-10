@@ -54,3 +54,4 @@
 - [Ty Clark III No. 4 Wake Forest Demon Deacons Football Tee](products/ty-clark-iii-no-4-wake-forest-demon-deacons-football-tee.md)
 - [Georgia Southern 2026 Sun Belt Champions 41-17 Shirt](products/georgia-southern-2026-sun-belt-champions-41-17-shirt.md)
 - [Wu-Tang Is for Da Bears Chicago Football Fan Shirt](products/wu-tang-is-for-da-bears-chicago-football-fan-shirt.md)
+- [Washington Commanders Peanuts Christmas Season Reason Shirt](products/washington-commanders-peanuts-christmas-season-reason-shirt.md)
